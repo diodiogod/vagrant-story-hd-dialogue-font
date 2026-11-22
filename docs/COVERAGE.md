@@ -1,6 +1,6 @@
 # Font coverage and roadmap
 
-Updated 2026-11-17. v0.11 beta: HD Fonts has 116 PNGs; HD Fonts + UI Art has 178.
+Updated 2026-11-22. v0.12 beta: HD Fonts has 116 PNGs; HD Fonts + UI Art has 181.
 Both use the same 8x fonts. [Edition scope](ART-DIRECTION.md).
 Coverage describes reconstructed assets, separately from where they were tested.
 
@@ -43,14 +43,14 @@ empty-hand poses. The silhouettes use the maintainer's flat cyan/black artwork,
 with the game's health tints. They have been reviewed in game.
 
 **Menu artwork so far:** all eight category tabs (orange selected / turquoise
-inactive); 20 equipment, armor, gem and grip symbols; eight controller prompts;
+inactive); 20 equipment, armor, gem and grip symbols; eight controller prompts and the D-pad;
 EQP / SET markers; diagonal/up arrows, three paper balloons, heart, emphasis
-marks and the attention exclamation. An additional Misc source cell is replaced,
+marks, the large orange timing exclamation, smooth balloon dots and the small black attention exclamation. An additional Misc source cell is replaced,
 but its natural-gameplay use remains unconfirmed. The plant/root-style
 and key-style source-cell graphics are also replaced; their gameplay uses
 remain unconfirmed.
 
-**Remaining:** unidentified source cells, the question and ellipsis markers,
+**Remaining:** unidentified source cells, the question mark,
 other condition/affinity icons, remaining arrows, bars and panel decoration.
 Menu art remains a work in progress and is excluded from the font progress
 estimate. HD Fonts keeps the original non-letter artwork. World and character

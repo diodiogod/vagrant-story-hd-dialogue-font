@@ -1,22 +1,22 @@
 {
-  "version": "0.11-beta",
+  "version": "0.12-beta",
   "target_android_version": "0.1-8969-g611bb8fb4",
   "inspected_apk_sha256": "28f1528dffb87a761ab1997a5d23bb62c5aa191b3a242a79a9baeb3629b206f5",
   "import_mode": "Transfer Data > ZIP file > Import; select archive without extraction",
   "required_root": "textures/SLUS-01040/replacements/",
-  "matching_texture_entries": 178,
+  "matching_texture_entries": 181,
   "extra_wrapper_directory_rejected": true,
   "config_yaml_excluded": true,
-  "pack_fingerprint": "17fd7c3fcea0316194eb4b1f0be65714716bc98e11b0e28ab7fa03364fd6bd2d",
+  "pack_fingerprint": "c65fe430d191fac5130619ea80ccf6daf922a92f1f9657d3d3ce12ee146ecb94",
   "format_verified_against_apk": true,
-  "device_evidence": "The new boss-results fonts and complete v0.11 archives await Android testing. Earlier device reports retain their recorded archive hashes.",
+  "device_evidence": "The new D-pad and combat punctuation, and the complete v0.12 archives, await Android device testing. Earlier reports retain their recorded hashes.",
   "required_filter_settings": {
     "texture_filtering": "Nearest Neighbor",
     "sprite_texture_filtering": "Nearest Neighbor"
   },
   "pgxp_workaround": "Disable PGXP Geometry Correction in per-game settings; keep both filters Nearest",
-  "archive_hashes": "GitHub release v0.11-beta: SHA256SUMS.txt",
-  "status": "v0.11 beta release",
+  "archive_hashes": "Local release-assets/SHA256SUMS.txt; intended GitHub tag v0.12-beta (not published)",
+  "status": "v0.12 beta prepared locally; unpublished",
   "current_payload_device_tested": false,
   "preceding_v05_device_report": {
     "evidence": "Maintainer reported the supplied Android package looks great; only affinity + appeared blurry.",
@@ -34,11 +34,11 @@
     },
     "ui-art": {
       "name": "HD Fonts + UI Art",
-      "pngs": 178,
-      "pack_fingerprint": "17fd7c3fcea0316194eb4b1f0be65714716bc98e11b0e28ab7fa03364fd6bd2d"
+      "pngs": 181,
+      "pack_fingerprint": "c65fe430d191fac5130619ea80ccf6daf922a92f1f9657d3d3ce12ee146ecb94"
     }
   },
   "device_tested_test_archive_sha256": "a6ef11d660a46abfa15b1e27d05eab6d833df2e799d51996cd99f18de6cff635",
   "edition_archive_hashes_pending": false,
-  "archive_manifest": "docs/v0.11/packages.json"
+  "archive_manifest": "docs/v0.12/packages.json"
 }

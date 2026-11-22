@@ -54,9 +54,10 @@ def main(release_date):
     install = re.sub(r'vagrant-story-font-v\d+\.\d+-(android|desktop)\.zip', lambda m: f'vagrant-story-font-v{package}-{m[1]}.zip', install)
     install = re.sub(r'exactly \d+ texture PNGs', f'exactly {count} texture PNGs', install)
     install = re.sub(r'\(\d+ PNG files\)', f'({count} PNG files)', install)
+    scale = '8x fonts; selected UI artwork at higher resolution' if manifest.get('asset_scales') else '8x'
     about = (
         f'Vagrant Story USA SLUS-01040 — HD Fonts & UI\n'
-        f'v{package} beta source collection: {count} PNGs at 8x.\n'
+        f'v{package} beta source collection: {count} PNGs, {scale}.\n'
         'Use a release ZIP to select HD Fonts or HD Fonts + UI Art.\n'
         'The source collection includes optional badges and body silhouettes.\n'
         'See README and docs for installation, comparisons and known issues.\n'

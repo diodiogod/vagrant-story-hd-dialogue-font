@@ -1,5 +1,38 @@
 # Visual changelog
 
+## v0.12 beta — 2026-11-22 · D-pad and combat expressions
+
+### Added
+
+- The final, maintainer-supplied D-pad artwork, including its black backing and blue highlights.
+- Smooth black dots for the one-, two- and three-dot battle balloons.
+- A large orange attack-timing exclamation with the traced angular shape, dark outer outline and wider orange inner band.
+
+### Fixed
+
+- Removed the white border from the small black attention exclamation inside battle balloons.
+
+These changes belong to **HD Fonts + UI Art**, which remains a work in progress.
+**HD Fonts** stays unchanged at 116 textures. The art edition has 181 textures:
+177 released files are unchanged, one is replaced and three are added.
+
+Art direction and interpretation by diodiogod.
+
+### D-pad
+
+![Original and final D-pad in the game renderer](docs/images/dpad-v0.12.png)
+
+### Battle balloons and timing mark
+
+![Original and final dots, black attention mark and orange timing mark](docs/images/combat-punctuation-v0.12.png)
+
+[Large exclamation detail](docs/images/large-exclamation-v0.12.png) ·
+[Testing](docs/TESTING.md#v012-beta)
+
+The complete art pack passed controlled Windows Vulkan checks at native and
+2x size, with no changes outside the 12 artwork draw regions. Android device
+testing of the final package remains pending.
+
 ## v0.11 beta — 2026-11-17 · Boss-results fonts
 
 ### Added

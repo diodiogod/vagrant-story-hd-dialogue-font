@@ -1,17 +1,17 @@
 # Vagrant Story HD Fonts & UI
 
-An 8× texture pack for **DuckStation · Vagrant Story USA (SLUS-01040)**.
+An HD texture pack for **DuckStation · Vagrant Story USA (SLUS-01040)**.
 Sharper dialogue, menus and HUD text, guided by the original lettering.
 
 ## Choose your edition
 
 <!-- downloads:start -->
-**v0.11 beta**
+**v0.12 beta**
 
 | Edition | What changes | Android | Desktop |
 | --- | --- | --- | --- |
-| **HD Fonts** | Dialogue, menus, HUD, combat and boss-results text; original pixel artwork | [ZIP](https://github.com/diodiogod/vagrant-story-hd-dialogue-font/releases/download/v0.11-beta/vagrant-story-fonts-v0.11-android.zip) | [ZIP](https://github.com/diodiogod/vagrant-story-hd-dialogue-font/releases/download/v0.11-beta/vagrant-story-fonts-v0.11-desktop.zip) |
-| **HD Fonts + UI Art** · WIP | The same fonts, plus material badges, body silhouettes, controller prompts, menu markers, arrows and expressions, and WIP equipment/category badges | [ZIP](https://github.com/diodiogod/vagrant-story-hd-dialogue-font/releases/download/v0.11-beta/vagrant-story-ui-art-v0.11-android.zip) | [ZIP](https://github.com/diodiogod/vagrant-story-hd-dialogue-font/releases/download/v0.11-beta/vagrant-story-ui-art-v0.11-desktop.zip) |
+| **HD Fonts** | Dialogue, menus, HUD, combat and boss-results text; original pixel artwork | [ZIP](https://github.com/diodiogod/vagrant-story-hd-dialogue-font/releases/download/v0.12-beta/vagrant-story-fonts-v0.12-android.zip) | [ZIP](https://github.com/diodiogod/vagrant-story-hd-dialogue-font/releases/download/v0.12-beta/vagrant-story-fonts-v0.12-desktop.zip) |
+| **HD Fonts + UI Art** · WIP | The same fonts, plus material badges, body silhouettes, controller prompts, menu markers, arrows and expressions, and WIP equipment/category badges | [ZIP](https://github.com/diodiogod/vagrant-story-hd-dialogue-font/releases/download/v0.12-beta/vagrant-story-ui-art-v0.12-android.zip) | [ZIP](https://github.com/diodiogod/vagrant-story-hd-dialogue-font/releases/download/v0.12-beta/vagrant-story-ui-art-v0.12-desktop.zip) |
 <!-- downloads:end -->
 
 Both editions share the same fonts. The original pixel art is part of the game's
@@ -21,8 +21,11 @@ character, so our sprite interpretations stay optional. [Art direction](docs/ART
 
 ## What's new
 
-- HD boss-results headings, score digits, bonus labels and rank names.
-- Included in both editions; existing UI artwork stays unchanged.
+- Final D-pad artwork with black backing and blue highlights.
+- Smooth battle-balloon dots and the large orange attack-timing exclamation.
+- Small black balloon exclamation with its white border removed.
+
+Included in **HD Fonts + UI Art**; the shared fonts remain unchanged.
 
 **Rough font/text progress: 90%.** Remaining menu icons and decoration are still in progress.
 [Roadmap](docs/COVERAGE.md) · [Release notes](RELEASE-NOTES.md) · [Visual changelog](CHANGELOG.md).
@@ -64,7 +67,7 @@ and restart the game. [Installation help](docs/INSTALL.md).
 
 [Category tabs](docs/images/categories-v0.9.png) · [Equipment and grips](docs/images/equipment-v0.9.png)
 
-[Controller buttons](docs/images/controller-buttons-v0.9.png) · [EQP, SET and attention !](docs/images/menu-markers-v0.9.png) · [Arrows and expressions](docs/images/arrows-expressions-v0.8.png)
+[D-pad](docs/images/dpad-v0.12.png) · [Combat expressions](docs/images/combat-punctuation-v0.12.png) · [Controller buttons](docs/images/controller-buttons-v0.9.png) · [EQP, SET and attention !](docs/images/menu-markers-v0.9.png) · [Arrows and expressions](docs/images/arrows-expressions-v0.8.png)
 
 ## More
 

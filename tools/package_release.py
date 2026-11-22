@@ -61,6 +61,10 @@ def validate(root=ROOT):
     selection = read_json(root/'editions.json')
     editions = edition_files(manifest, selection)
     expected = editions['ui-art']
+    scales = manifest.get('asset_scales', {})
+    require(isinstance(scales, dict), 'Invalid asset scale overrides')
+    require(set(scales) <= set(selection['groups']['ui-art']), 'Scale override must name optional artwork')
+    require(all(type(s) is int and s in (16,32) for s in scales.values()), 'Unsupported artwork scale')
     repl = root/'textures/SLUS-01040/replacements'
     actual = {p.name:digest(p.read_bytes()) for p in repl.iterdir() if p.is_file()}
     require(actual == expected, 'Texture files differ from the reviewed manifest')
@@ -71,7 +75,8 @@ def validate(root=ROOT):
         data = (repl/name).read_bytes()
         require(data[:16] == b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR', f'Invalid PNG: {name}')
         _, _, width, height = map(int, match.groups())
-        require(struct.unpack('>II',data[16:24]) == (width*8,height*8), f'Wrong 8x size: {name}')
+        scale = scales.get(name,8)
+        require(struct.unpack('>II',data[16:24]) == (width*scale,height*scale), f'Wrong {scale}x size: {name}')
     old = read_json(root/'docs/v0.2/verification.json')
     require(len(old['files']) == 7, 'Missing original dialogue manifest')
     require(all(editions['fonts'].get(r['filename']) == r['sha256'] for r in old['files']), 'Published dialogue changed')
@@ -89,8 +94,11 @@ def validate(root=ROOT):
 
 
 def about(manifest, edition, count):
+    scale = '8x'
+    if manifest.get('asset_scales') and 'ui-art' in edition['groups']:
+        scale = '8x fonts; selected UI artwork at higher resolution'
     return (f"Vagrant Story USA SLUS-01040 — {edition['name']}\n"
-            f"v{manifest['package_version']} beta: {count} PNGs at 8x.\n{edition['description']}\n"
+            f"v{manifest['package_version']} beta: {count} PNGs, {scale}.\n{edition['description']}\n"
             'Install one complete edition. Remove the previous replacements folder when switching.\n'
             'Both texture filters: Nearest Neighbor. Android 8969: PGXP Geometry Correction off per game.\n'
             'No game, BIOS, saves or emulator included.\n').encode('utf-8')

@@ -1,0 +1,274 @@
+{
+  "scope": "Optional UI artwork: final D-pad, balloon dots, large timing exclamation and small attention-mark rim removal",
+  "art_direction_and_interpretation": "diodiogod",
+  "new_generation_during_release_integration": false,
+  "final_masters_preserved_byte_for_byte": true,
+  "assets": [
+    {
+      "name": "balloon-dot",
+      "native_rect": [
+        90,
+        18,
+        5,
+        5
+      ],
+      "clut": [
+        992,
+        220
+      ],
+      "palette_words": [
+        0,
+        22197,
+        23254,
+        24311,
+        25368,
+        26425,
+        2114,
+        8456,
+        16912,
+        12684,
+        10678,
+        8499,
+        5329,
+        16950,
+        4270,
+        1062
+      ],
+      "draw_rgb": [
+        128,
+        128,
+        128
+      ],
+      "evidence": "BATTLE.PRG/2842C.c func_80095C18 repeats UV90,18 size5x5 at spacing6 for kinds1,2,3.",
+      "master": "assets/sources/ui-art-v0.12/balloon-dot.png",
+      "master_sha256": "8ac1c155375c8761ef247f17069eae59f493a1ad06fe9d5c5a9a0e51f4b51d9d",
+      "source_page": 2,
+      "page_origin": [
+        448,
+        256
+      ],
+      "registration_rect": [
+        88,
+        18,
+        8,
+        5
+      ],
+      "filename": "texpage-STP4-AD432F45EE53E1DB-7818540C2AD3B887-64x256-88-18-8x5-P0-15.png",
+      "sha256": "eda8cf29dc3ca2198cafdd3c6351befea2338a972d44c491f7e893c7e5b9d332",
+      "fit": {
+        "master_visible_bounds": [
+          281,
+          279,
+          970,
+          974
+        ],
+        "scale": 0.034532374100719423,
+        "placed_box": [
+          8,
+          8,
+          32,
+          32
+        ]
+      },
+      "alpha_threshold": 128,
+      "neighboring_registration_texels_preserved": true,
+      "replacement_scale": 8,
+      "final_selection": "Maintainer requested this selected final artwork in the next combined release"
+    },
+    {
+      "name": "large-timing-exclamation",
+      "source_page": 2,
+      "page_origin": [
+        448,
+        256
+      ],
+      "native_rect": [
+        192,
+        0,
+        22,
+        32
+      ],
+      "clut": [
+        960,
+        221
+      ],
+      "palette_words": [
+        0,
+        32772,
+        32839,
+        32907,
+        33997,
+        35088,
+        37234,
+        38325,
+        39415,
+        41562,
+        43642,
+        45755,
+        48892,
+        51005,
+        53118,
+        56255
+      ],
+      "draw_rgb": [
+        240,
+        64,
+        32
+      ],
+      "palette_from_source_state": "playtest-states/savestate_3.sav",
+      "evidence": "BATTLE.PRG/2842C.c func_800970BC: UV192,0 to214,32, CLUT960,221, RGB240,64,32",
+      "master": "assets/sources/ui-art-v0.12/large-timing-exclamation.png",
+      "master_sha256": "73866fff63380d4ef0a61409a67299bb3dc4a56b379794d1b4aaedef7aeb8c09",
+      "registration_rect": [
+        192,
+        0,
+        24,
+        32
+      ],
+      "filename": "texpage-STP4-D0DAE12DA757FB53-10372DDFDDA62BD6-64x256-192-0-24x32-P0-15.png",
+      "sha256": "e6adf22c0c2a7ae07512bc4b7351c5d5f7079ce60980ffca0a0b0f3c11d41f7a",
+      "fit": {
+        "master_visible_bounds": [
+          45,
+          52,
+          957,
+          1484
+        ],
+        "scale": 0.7150837988826816,
+        "placed_box": [
+          26,
+          0,
+          678,
+          1024
+        ]
+      },
+      "alpha_threshold": 128,
+      "neighboring_registration_texels_preserved": true,
+      "contour_direction": "User-approved traced shape with thick dark outer surround and substantially wider orange inner band",
+      "replacement_scale": 32,
+      "final_selection": "Maintainer requested this selected final artwork in the next combined release"
+    },
+    {
+      "name": "attention-exclamation",
+      "master": "assets/sources/ui-art-v0.12/attention-exclamation.png",
+      "master_sha256": "80b0ed186b0c5150d5ce7603bac8fe6d03b97adec0808db263a901f5f839f65c",
+      "master_size": [
+        224,
+        384
+      ],
+      "source_id": "attention-exclamation",
+      "source_page": 2,
+      "page_origin": [
+        448,
+        256
+      ],
+      "native_rect": [
+        152,
+        17,
+        7,
+        12
+      ],
+      "registration_rect": [
+        152,
+        17,
+        8,
+        12
+      ],
+      "clut": [
+        992,
+        220
+      ],
+      "palette_words": [
+        0,
+        22197,
+        23254,
+        24311,
+        25368,
+        26425,
+        2114,
+        8456,
+        16912,
+        12684,
+        10678,
+        8499,
+        5329,
+        16950,
+        4270,
+        1062
+      ],
+      "filename": "texpage-STP4-DFB80ADD5686C4F0-7818540C2AD3B887-64x256-152-17-8x12-P0-15.png",
+      "sha256": "87a6d5c5fb86bf6c01de982f44d32f83cdf66a5a1669b2eb5d876512d4eadf73",
+      "alpha_threshold": 128,
+      "ps1_alpha": 128,
+      "opaque_black_carrier_rgb": 1,
+      "full_canvas_scale": "224x384 to 56x96; no crop, recenter or distortion",
+      "neighboring_registration_texels_preserved": true,
+      "color_method": "User colors",
+      "usage_confirmed": true,
+      "draw_rgb": [
+        128,
+        128,
+        128
+      ],
+      "method": "Remove the white matte in place; no regenerated shape, crop, fitting or movement.",
+      "exact_registered_dark_pixels_retained": 1117,
+      "white_rim_pixels_removed": 1085,
+      "replacement_scale": 8,
+      "final_selection": "Maintainer requested this selected final artwork in the next combined release"
+    },
+    {
+      "name": "dpad",
+      "source_page": 1,
+      "page_origin": [
+        768,
+        0
+      ],
+      "clut": [
+        944,
+        223
+      ],
+      "native_rect": [
+        184,
+        160,
+        30,
+        30
+      ],
+      "registration_rect": [
+        184,
+        160,
+        32,
+        30
+      ],
+      "filename": "texpage-STP4-AC092C8BD779F8ED-B8B860E78B335DFB-64x256-184-160-32x30-P0-15.png",
+      "sha256": "aa0ba67c5746494b4da28703fe9e15b5f726ce1bf2982b67e77103288ea8bb42",
+      "replacement_scale": 8,
+      "draw_rgb": [
+        128,
+        128,
+        128
+      ],
+      "method": "Maintainer-supplied transparent PNG; shared canvas transform for all four buttons; opaque black encoded with nonzero RGB carrier",
+      "source_master_preserved_byte_for_byte": true,
+      "source_regenerated": false,
+      "opaque_black_sentinel_pixels_corrected": 17,
+      "user_approved": true,
+      "master": "assets/sources/ui-art-v0.12/dpad-final.png",
+      "master_sha256": "c40fed8f398dac5eabc549a69e3fd8262851465dfcbceea6335f991bb6767198"
+    }
+  ],
+  "published_attention_reference": {
+    "path": "assets/sources/ui-art-v0.12/attention-exclamation-v0.11.png",
+    "sha256": "5149e0d3490e985b87669b4cd701a824c50a3a5b5fddecf8a9db45020858603c"
+  },
+  "large_exclamation_final_prompt": "Use case: precise-object-edit.\nEdit the attached exclamation sprite. Change ONLY the orange/amber INNER bevel band between the cream face and the dark brown outer outline.\n\nMake the deeper orange part of this inner band about 75 percent wider (roughly 1.75 times its current width), continuously around BOTH the long bar and the separate dot. Expand this orange band inward into the cream face. Give the deeper warm orange/ochre portion enough visible area to read as a substantial colored band, rather than a thin pale-gold line. Retain a restrained narrow lighter highlight on the upper-left side and the existing deeper orange lower-right shading.\n\nKeep the thick DARK BROWN OUTER outline at its present weight, darkness and outer boundary. Preserve the approved angular cap, shoulder notches, uneven lower tip, irregular detached dot, the narrow gap between bar and dot, and their exact arrangement and scale. Keep the cream face and its subtle shading. Preserve the current untinted cream/amber/brown palette; the game itself supplies the orange tint.\n\nKeep the original 1040 by 1512 canvas, full framing, and genuinely transparent background. Only the interior colored bevel becomes wider; preserve the approved exterior silhouette.",
+  "large_exclamation_generation_mode": "Built-in image_gen edit",
+  "large_exclamation_source_palette_preserved": true,
+  "large_exclamation_game_tint": [
+    240,
+    64,
+    32
+  ],
+  "attention_method": "Remove white rim in the registered sprite without moving retained black pixels; no new shape generation.",
+  "balloon_paper_artwork_changed": false,
+  "android_device_tested": false
+}

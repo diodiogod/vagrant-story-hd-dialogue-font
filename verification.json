@@ -1,12 +1,12 @@
 {
   "name": "Vagrant Story HD Fonts & UI",
-  "version": "0.11-beta",
-  "package_version": "0.11",
-  "date": "2026-11-17",
+  "version": "0.12-beta",
+  "package_version": "0.12",
+  "date": "2026-11-22",
   "game": "Vagrant Story USA SLUS-01040",
   "scale": 8,
-  "pngs": 178,
-  "pack_fingerprint": "17fd7c3fcea0316194eb4b1f0be65714716bc98e11b0e28ab7fa03364fd6bd2d",
+  "pngs": 181,
+  "pack_fingerprint": "c65fe430d191fac5130619ea80ccf6daf922a92f1f9657d3d3ce12ee146ecb94",
   "files": [
     {
       "filename": "texpage-STP4-065D13C54C34C0FB-69491D7E26769824-64x256-228-0-28x16-P0-15.png",
@@ -509,6 +509,14 @@
       "sha256": "5c9870d6c62b85edcf544fe4464927f1149b322f2e1aa4cab2a54693d1df8062"
     },
     {
+      "filename": "texpage-STP4-AC092C8BD779F8ED-B8B860E78B335DFB-64x256-184-160-32x30-P0-15.png",
+      "sha256": "aa0ba67c5746494b4da28703fe9e15b5f726ce1bf2982b67e77103288ea8bb42"
+    },
+    {
+      "filename": "texpage-STP4-AD432F45EE53E1DB-7818540C2AD3B887-64x256-88-18-8x5-P0-15.png",
+      "sha256": "eda8cf29dc3ca2198cafdd3c6351befea2338a972d44c491f7e893c7e5b9d332"
+    },
+    {
       "filename": "texpage-STP4-AD64CFEEF9AC4182-04763BAD5CD988E4-64x256-184-128-16x16-P0-15.png",
       "sha256": "11337fc8e8b1c74b98c044d406d2a9f4f118b4211524f7b83a004710f6491155"
     },
@@ -585,6 +593,10 @@
       "sha256": "bed948c1321d2577aec3364ca51383039335ea60bd1e7f9842aa6eb3555b45b8"
     },
     {
+      "filename": "texpage-STP4-D0DAE12DA757FB53-10372DDFDDA62BD6-64x256-192-0-24x32-P0-15.png",
+      "sha256": "e6adf22c0c2a7ae07512bc4b7351c5d5f7079ce60980ffca0a0b0f3c11d41f7a"
+    },
+    {
       "filename": "texpage-STP4-D4E4C8F91ECB03DA-04763BAD5CD988E4-64x256-96-112-16x16-P0-15.png",
       "sha256": "799c3c48e631ff9ac78250d6dc7334c40aaf175b85fead3f9a730ecfb0bcf49c"
     },
@@ -626,7 +638,7 @@
     },
     {
       "filename": "texpage-STP4-DFB80ADD5686C4F0-7818540C2AD3B887-64x256-152-17-8x12-P0-15.png",
-      "sha256": "5149e0d3490e985b87669b4cd701a824c50a3a5b5fddecf8a9db45020858603c"
+      "sha256": "87a6d5c5fb86bf6c01de982f44d32f83cdf66a5a1669b2eb5d876512d4eadf73"
     },
     {
       "filename": "texpage-STP4-E53FBEE44293F354-CBF39C0936C27EBA-64x256-216-28-28x12-P0-15.png",
@@ -966,16 +978,23 @@
       "possible_boss_ranks": 16,
       "unique_rank_words": 21,
       "added_palette_textures": 15
+    },
+    "dpad_and_combat_punctuation_artwork": {
+      "edition": "ui-art",
+      "dpad": true,
+      "balloon_dots": true,
+      "large_attack_timing_exclamation": true,
+      "small_attention_white_rim_removed": true
     }
   },
   "rough_progress": {
     "percent": 90,
     "kind": "Rough font/text estimate; other artwork excluded"
   },
-  "previous_release": "docs/v0.10/verification.json",
-  "unchanged_published_pngs": 163,
-  "changed_published_pngs": 0,
-  "added_pngs": 15,
+  "previous_release": "docs/v0.11/verification.json",
+  "unchanged_published_pngs": 177,
+  "changed_published_pngs": 1,
+  "added_pngs": 3,
   "windows": {
     "version": "0.1-12083-g00e299795",
     "renderer": "Vulkan",
@@ -1082,7 +1101,7 @@
       "current_popup_sign_revision_device_tested": false
     },
     "material_badges_device_tested": false,
-    "device_evidence": "The new boss-results fonts and complete v0.11 archives await Android testing. Earlier device reports retain their recorded archive hashes.",
+    "device_evidence": "The new D-pad and combat punctuation, and the complete v0.12 archives, await Android device testing. Earlier reports retain their recorded hashes.",
     "tested_pack_fingerprint": "9c8e30306556bbd7ed19d0481b969a2d04a687ae29667b275b3b1adf419a69b6",
     "tested_archive_sha256": "a6ef11d660a46abfa15b1e27d05eab6d833df2e799d51996cd99f18de6cff635",
     "fonts_edition_separate_device_import_tested": false,
@@ -1135,7 +1154,8 @@
         "build_specified": false,
         "on_device_archive_hash_recorded": false
       }
-    }
+    },
+    "v012_release_preparation_requested": true
   },
   "menu_glow": {
     "included_in_pack": true,
@@ -1162,8 +1182,8 @@
   "known_issues": {
     "information_framebuffer_ghost": "Native framebuffer-copy lettering can remain beneath the HD heading. Transparency retained; no black-fill workaround included."
   },
-  "release_packages": "docs/v0.11/packages.json",
-  "status": "v0.11 beta release",
+  "release_packages": "docs/v0.12/packages.json",
+  "status": "v0.12 beta prepared locally; unpublished",
   "previous_development": "docs/v0.5/verification.json",
   "unchanged_v05_pngs": 101,
   "edition_manifest": "editions.json",
@@ -1175,8 +1195,8 @@
     },
     "ui-art": {
       "name": "HD Fonts + UI Art",
-      "pngs": 178,
-      "pack_fingerprint": "17fd7c3fcea0316194eb4b1f0be65714716bc98e11b0e28ab7fa03364fd6bd2d"
+      "pngs": 181,
+      "pack_fingerprint": "c65fe430d191fac5130619ea80ccf6daf922a92f1f9657d3d3ce12ee146ecb94"
     }
   },
   "shared_fonts_reference": {
@@ -1209,5 +1229,15 @@
     "editing_record": "docs/editing-records-v0.10.json",
     "registration_evidence": "docs/evidence/ui-art-registration-v0.10.json",
     "render_evidence": "docs/evidence/ui-art-rendered-v0.10.json"
+  },
+  "asset_scales": {
+    "texpage-STP4-D0DAE12DA757FB53-10372DDFDDA62BD6-64x256-192-0-24x32-P0-15.png": 32
+  },
+  "ui_art_v012": {
+    "editing_record": "docs/editing-records-v0.12.json",
+    "registration_evidence": "docs/evidence/ui-art-registration-v0.12.json",
+    "render_evidence": "docs/evidence/ui-art-rendered-v0.12.json",
+    "work_in_progress": true,
+    "android_device_tested": false
   }
 }

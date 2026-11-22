@@ -30,7 +30,7 @@ recognize the shape at its actual game size. The body diagrams use flat fills
 and black outlines; the material badges use graphic metallic shading. Neither
 is presented as proof of what the original artists intended.
 
-The art edition is a work in progress. The eight controller prompts are included;
+The art edition is a work in progress. The D-pad and eight controller prompts are included;
 remaining icons and decoration need their own review. Future art changes stay
 in this edition; font improvements remain shared. Comparisons go in the
 [visual changelog](../CHANGELOG.md).

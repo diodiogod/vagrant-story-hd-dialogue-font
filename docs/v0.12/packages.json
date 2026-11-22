@@ -1,0 +1,45 @@
+{
+  "version": "0.12-beta",
+  "status": "Validated release packages",
+  "shared_fonts_identical": true,
+  "dialogue_unchanged": true,
+  "android_import_path_controls_passed": true,
+  "archives": [
+    {
+      "name": "vagrant-story-fonts-v0.12-android.zip",
+      "edition": "fonts",
+      "platform": "android",
+      "pngs": 116,
+      "bytes": 16169007,
+      "sha256": "15dd555d4dc83fb2c30b29cba6422b368ab70aa5a70f3044c090c6a6ec458f38",
+      "pack_fingerprint": "14af999eb92016b6bfe4e3be807fec8020c34b6f5c83e794f742f38aea8bb9c8"
+    },
+    {
+      "name": "vagrant-story-fonts-v0.12-desktop.zip",
+      "edition": "fonts",
+      "platform": "desktop",
+      "pngs": 116,
+      "bytes": 16167593,
+      "sha256": "f65f0c76e6f26dcb714c00d70d989d5a4e7776c61c3877668fa9f0f197eac0ff",
+      "pack_fingerprint": "14af999eb92016b6bfe4e3be807fec8020c34b6f5c83e794f742f38aea8bb9c8"
+    },
+    {
+      "name": "vagrant-story-ui-art-v0.12-android.zip",
+      "edition": "ui-art",
+      "platform": "android",
+      "pngs": 181,
+      "bytes": 17483784,
+      "sha256": "90325b1573357667929f657c77c8d011465b75e7bdefe14781e066ec3c17f983",
+      "pack_fingerprint": "c65fe430d191fac5130619ea80ccf6daf922a92f1f9657d3d3ce12ee146ecb94"
+    },
+    {
+      "name": "vagrant-story-ui-art-v0.12-desktop.zip",
+      "edition": "ui-art",
+      "platform": "desktop",
+      "pngs": 181,
+      "bytes": 17481273,
+      "sha256": "b8d5a09b251532d3c8b51034e16996fe7936fd98ed546aa246de8fea294ebda7",
+      "pack_fingerprint": "c65fe430d191fac5130619ea80ccf6daf922a92f1f9657d3d3ce12ee146ecb94"
+    }
+  ]
+}

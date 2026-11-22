@@ -3,6 +3,7 @@ import copy
 import re
 import unittest
 import zipfile
+from unittest.mock import patch
 from package_release import ROOT, accepts_android, build, digest, edition_files, read_json, validate
 
 
@@ -11,6 +12,7 @@ class ReleaseTests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest, cls.selection, cls.editions = validate()
         cls.report = build()
+        cls.art_updates = {a['filename']:a['sha256'] for a in read_json(ROOT/'docs/editing-records-v0.12.json')['assets']}
 
     def test_shared_fonts_extend_reviewed_v06_without_changing_existing_fonts(self):
         prior = read_json(ROOT/'docs/v0.6/verification.json')
@@ -26,7 +28,7 @@ class ReleaseTests(unittest.TestCase):
 
     def test_art_is_only_the_reviewed_optional_rectangles(self):
         optional = set(self.editions['ui-art'])-set(self.editions['fonts'])
-        self.assertEqual(62,len(optional))
+        self.assertEqual(65,len(optional))
         self.assertEqual(2,sum('-A4CF47DD968DAA08-' in n for n in optional))
         self.assertEqual(1,sum('-A9FBF4E578AF475A-' in n for n in optional))
         for name, value in self.editions['fonts'].items():
@@ -93,7 +95,7 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(2,assets['attention-exclamation']['source_page'])
         for asset in assets.values():
             with self.subTest(asset=asset['name']):
-                self.assertEqual(asset['sha256'],self.editions['ui-art'][asset['filename']])
+                self.assertEqual(self.art_updates.get(asset['filename'],asset['sha256']),self.editions['ui-art'][asset['filename']])
                 self.assertNotIn(asset['filename'],self.editions['fonts'])
                 self.assertEqual(asset['master_sha256'],digest((ROOT/asset['master']).read_bytes()))
         evidence = read_json(ROOT/'docs/evidence/ui-art-rendered-v0.9.json')
@@ -107,7 +109,7 @@ class ReleaseTests(unittest.TestCase):
         before = {r['filename']:r['sha256'] for r in prior['files']}
         after = self.editions['ui-art']
         results = {a['filename'] for a in read_json(ROOT/'docs/editing-records-v0.11.json')['assets']}
-        self.assertEqual(42,len(set(after)-set(before)-results))
+        self.assertEqual(45,len(set(after)-set(before)-results))
         replaced = {n for n,h in before.items() if after[n]!=h}
         self.assertEqual(4,len(replaced))
         self.assertTrue(all('-152-128-16x16-' in n or '-168-128-16x16-' in n for n in replaced))
@@ -137,10 +139,10 @@ class ReleaseTests(unittest.TestCase):
             self.assertNotIn(asset['filename'],self.editions['fonts'])
         prior = {r['filename']:r['sha256'] for r in read_json(ROOT/'docs/v0.9/verification.json')['files']}
         self.assertEqual(161,len(prior))
-        self.assertTrue(all(self.editions['ui-art'][n]==h for n,h in prior.items()))
+        self.assertTrue(all(self.editions['ui-art'][n]==self.art_updates.get(n,h) for n,h in prior.items()))
         v010 = {r['filename']:r['sha256'] for r in read_json(ROOT/'docs/v0.10/verification.json')['files']}
         self.assertEqual({a['filename'] for a in assets.values()},set(v010)-set(prior))
-        self.assertTrue(all(self.editions['ui-art'][n]==h for n,h in v010.items()))
+        self.assertTrue(all(self.editions['ui-art'][n]==self.art_updates.get(n,h) for n,h in v010.items()))
         evidence = read_json(ROOT/'docs/evidence/ui-art-rendered-v0.10.json')
         self.assertEqual(read_json(ROOT/'docs/v0.10/verification.json')['pack_fingerprint'],evidence['pack_fingerprint'])
         self.assertEqual(0,evidence['changed_pixels_outside_artwork'])
@@ -177,7 +179,7 @@ class ReleaseTests(unittest.TestCase):
     def test_switching_requires_removal_of_old_art(self):
         old_art = self.editions['ui-art']
         imported_fonts = dict(old_art,**self.editions['fonts'])
-        self.assertEqual(178,len(imported_fonts))
+        self.assertEqual(181,len(imported_fonts))
         self.assertNotEqual(imported_fonts,self.editions['fonts'])
         for name in self.selection['groups']['ui-art']:
             imported_fonts.pop(name)
@@ -194,7 +196,8 @@ class ReleaseTests(unittest.TestCase):
         for page in range(3):
             self.assertEqual(5,sum(a['page']==page for a in assets.values()))
         prior = {r['filename']:r['sha256'] for r in read_json(ROOT/'docs/v0.10/verification.json')['files']}
-        self.assertEqual(set(assets),set(self.editions['ui-art'])-set(prior))
+        v011 = read_json(ROOT/'docs/v0.11/verification.json')
+        self.assertEqual(set(assets),{r['filename'] for r in v011['files']}-set(prior))
         for name,asset in assets.items():
             self.assertIn(name,self.selection['groups']['fonts'])
             self.assertNotIn(name,self.selection['groups']['ui-art'])
@@ -203,13 +206,13 @@ class ReleaseTests(unittest.TestCase):
         for master in record['masters']:
             self.assertEqual(master['sha256'],digest((ROOT/master['path']).read_bytes()))
         evidence = read_json(ROOT/'docs/evidence/results-rendered-v0.11.json')
-        self.assertEqual(self.manifest['pack_fingerprint'],evidence['pack_fingerprint'])
-        self.assertEqual(self.manifest['editions']['fonts']['pack_fingerprint'],evidence['font_pack_fingerprint'])
+        self.assertEqual(v011['pack_fingerprint'],evidence['pack_fingerprint'])
+        self.assertEqual(v011['editions']['fonts']['pack_fingerprint'],evidence['font_pack_fingerprint'])
         initial = evidence['original_to_initial_hd']
         final = evidence['initial_to_corrected_hd']
         self.assertEqual(0,initial['changed_pixels_outside_text_regions'])
         self.assertEqual(0,final['changed_pixels_outside_rank_heading'])
-        self.assertEqual(self.editions['ui-art'],{r['filename']:r['sha256'] for r in final['pack_files']})
+        self.assertEqual({r['filename']:r['sha256'] for r in v011['files']},{r['filename']:r['sha256'] for r in final['pack_files']})
         self.assertEqual(final['frame_hashes']['corrected_hd'],digest((ROOT/evidence['comparison_images']['hd']).read_bytes()))
         self.assertEqual(initial['frame_hashes']['original'],digest((ROOT/evidence['comparison_images']['original']).read_bytes()))
         self.assertEqual(21,len(record['rank_words']))
@@ -224,6 +227,45 @@ class ReleaseTests(unittest.TestCase):
         text = (ROOT/'README.md').read_text(encoding='utf-8')
         links = re.findall(r'/releases/download/v'+re.escape(self.manifest['package_version'])+r'-beta/([^\s)]+\.zip)',text)
         self.assertEqual(sorted(r['name'] for r in self.report['archives']),sorted(links))
+
+    def test_v012_contains_only_the_four_selected_artwork_changes(self):
+        record = read_json(ROOT/'docs/editing-records-v0.12.json')
+        assets = {a['name']:a for a in record['assets']}
+        expected = {'dpad':[184,160,30,30], 'balloon-dot':[90,18,5,5],
+                    'large-timing-exclamation':[192,0,22,32], 'attention-exclamation':[152,17,7,12]}
+        self.assertEqual(set(expected),set(assets))
+        prior = {r['filename']:r['sha256'] for r in read_json(ROOT/'docs/v0.11/verification.json')['files']}
+        current = self.editions['ui-art']
+        self.assertEqual(181,len(current))
+        self.assertEqual({assets['attention-exclamation']['filename']},{n for n,h in prior.items() if current[n]!=h})
+        self.assertEqual({a['filename'] for name,a in assets.items() if name!='attention-exclamation'},set(current)-set(prior))
+        for name,asset in assets.items():
+            self.assertEqual(expected[name],asset['native_rect'])
+            self.assertEqual(asset['sha256'],current[asset['filename']])
+            self.assertNotIn(asset['filename'],self.editions['fonts'])
+            self.assertEqual(asset['master_sha256'],digest((ROOT/asset['master']).read_bytes()))
+        self.assertEqual('c40fed8f398dac5eabc549a69e3fd8262851465dfcbceea6335f991bb6767198',assets['dpad']['master_sha256'])
+        self.assertEqual('73866fff63380d4ef0a61409a67299bb3dc4a56b379794d1b4aaedef7aeb8c09',assets['large-timing-exclamation']['master_sha256'])
+        self.assertEqual({assets['large-timing-exclamation']['filename']:32},self.manifest['asset_scales'])
+        evidence = read_json(ROOT/'docs/evidence/ui-art-rendered-v0.12.json')
+        self.assertEqual('passed',evidence['status'])
+        self.assertEqual(self.manifest['pack_fingerprint'],evidence['pack_fingerprint'])
+        self.assertEqual(0,evidence['changed_pixels_outside_artwork'])
+        self.assertEqual(12,len(evidence['samples']))
+        self.assertEqual({(name,z) for name in expected for z in [1,2]}, {(s['name'],s['zoom']) for s in evidence['samples']})
+        self.assertFalse(evidence['android_device_tested'])
+
+    def test_higher_resolution_artwork_requires_exact_scoped_dimensions(self):
+        original_read = read_json
+        large = next(iter(self.manifest['asset_scales']))
+        font = next(iter(self.editions['fonts']))
+        for overrides in [{}, {large:16}, {font:32}, {'unknown.png':32}, {large:0}]:
+            broken = copy.deepcopy(self.manifest)
+            broken['asset_scales'] = overrides
+            def read_override(path):
+                return broken if path==ROOT/'verification.json' else original_read(path)
+            with self.subTest(overrides=overrides), patch('package_release.read_json',side_effect=read_override):
+                with self.assertRaises(ValueError): validate()
 
     def test_archive_build_is_deterministic(self):
         repeated = build()

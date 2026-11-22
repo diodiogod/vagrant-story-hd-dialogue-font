@@ -23,3 +23,7 @@ Review the notes, comparisons and archives before publishing. When publication
 is authorized, commit and push, create the annotated tag and a draft GitHub
 prerelease, upload the four ZIPs and SHA256SUMS, verify them, then publish.
 Preparation does not push, tag or create a GitHub release. No game data is included.
+
+Textures default to 8x. Individually reviewed higher-resolution UI artwork is
+listed in `verification.json` under `asset_scales`; the packager checks its
+declared dimensions and keeps these exceptions out of the Fonts edition.

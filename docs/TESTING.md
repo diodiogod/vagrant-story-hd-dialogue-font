@@ -1,5 +1,31 @@
 # Testing
 
+## v0.12 beta
+
+The complete 181-texture UI Art candidate was checked against the published
+178-texture v0.11 pack in a copied-state drawing specimen. All four changes
+appear at native and 2x size: six repeated dot draws, two small attention
+exclamations, two large orange timing exclamations and two D-pad draws.
+DuckStation 0.1-12083, Vulkan 5× and both filters Nearest were used for both
+frame-3000 captures. The source save, disc and VRAM data were not modified.
+
+Matched frames have **zero changed pixels outside the 12 artwork regions**.
+The black dot/attention/D-pad interiors remain opaque. The large exclamation
+uses its original palette and RGB240,64,32 game tint; its export is 32x to
+retain the narrow bar/dot gap. Other textures stay at 8x. All 116 shared fonts
+and 177 of the 178 released textures remain byte-identical; only the small
+attention mark is replaced, and three artwork files are added.
+
+[D-pad](images/dpad-v0.12.png) · [Combat expressions](images/combat-punctuation-v0.12.png) ·
+[Full measurements](evidence/ui-art-rendered-v0.12.json) ·
+[Registration](evidence/ui-art-registration-v0.12.json) ·
+[Final source records](editing-records-v0.12.json).
+
+This is controlled rendering coverage. Natural shortcut/event behavior and
+Android device testing of the final complete archives remain pending. Earlier
+device reports apply only to their recorded packages. Archive paths, dimensions,
+hashes, CRCs and edition separation are checked by the release packager.
+
 ## v0.11 beta
 
 Boss-results headings, digits and the GLADIATOR rank were checked in the supplied

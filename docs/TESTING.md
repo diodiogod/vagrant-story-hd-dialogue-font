@@ -11,8 +11,9 @@ frame-3000 captures. The source save, disc and VRAM data were not modified.
 
 Matched frames have **zero changed pixels outside the 12 artwork regions**.
 The black dot/attention/D-pad interiors remain opaque. The large exclamation
-uses its original palette and RGB240,64,32 game tint; its export is 32x to
-retain the narrow bar/dot gap. Other textures stay at 8x. All 116 shared fonts
+uses the selected Photoshop final, its original palette and RGB240,64,32 game
+tint; its 32x export retains the supplied painted contours and depth. Other
+textures stay at 8x. All 116 shared fonts
 and 177 of the 178 released textures remain byte-identical; only the small
 attention mark is replaced, and three artwork files are added.
 

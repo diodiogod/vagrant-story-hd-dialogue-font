@@ -118,7 +118,7 @@
       "palette_from_source_state": "playtest-states/savestate_3.sav",
       "evidence": "BATTLE.PRG/2842C.c func_800970BC: UV192,0 to214,32, CLUT960,221, RGB240,64,32",
       "master": "assets/sources/ui-art-v0.12/large-timing-exclamation.png",
-      "master_sha256": "73866fff63380d4ef0a61409a67299bb3dc4a56b379794d1b4aaedef7aeb8c09",
+      "master_sha256": "e50f327d012acf63ec1bdef08e0d1dd2891bd9569f6b83836df02b33c35a6c40",
       "registration_rect": [
         192,
         0,
@@ -126,27 +126,82 @@
         32
       ],
       "filename": "texpage-STP4-D0DAE12DA757FB53-10372DDFDDA62BD6-64x256-192-0-24x32-P0-15.png",
-      "sha256": "e6adf22c0c2a7ae07512bc4b7351c5d5f7079ce60980ffca0a0b0f3c11d41f7a",
+      "sha256": "3319a3112ac3a5166e0f9f7925e1530391e489db648b7d31f43407dd4f1a1a5c",
       "fit": {
         "master_visible_bounds": [
-          45,
-          52,
-          957,
-          1484
+          42,
+          49,
+          955,
+          1491
         ],
-        "scale": 0.7150837988826816,
+        "scale": 0.710124826629681,
         "placed_box": [
-          26,
+          28,
           0,
-          678,
+          676,
           1024
         ]
       },
       "alpha_threshold": 128,
       "neighboring_registration_texels_preserved": true,
-      "contour_direction": "User-approved traced shape with thick dark outer surround and substantially wider orange inner band",
       "replacement_scale": 32,
-      "final_selection": "Maintainer requested this selected final artwork in the next combined release"
+      "final_selection": "Maintainer-selected exclafinal.png, 2026-12-02",
+      "source_master_preserved_byte_for_byte": true,
+      "source_regenerated": false,
+      "user_approved": true,
+      "method": "Final maintainer Photoshop export, uniformly fitted as a whole, native palette and STP reconstructed",
+      "source_filename": "exclafinal.png",
+      "selected_date": "2026-12-02",
+      "alpha_registration": {
+        "status": "Maintainer selected final Photoshop export; renderer pending",
+        "source_sha256": "e50f327d012acf63ec1bdef08e0d1dd2891bd9569f6b83836df02b33c35a6c40",
+        "master": "exclafinal.png",
+        "master_sha256": "e50f327d012acf63ec1bdef08e0d1dd2891bd9569f6b83836df02b33c35a6c40",
+        "dimensions": [
+          1032,
+          1524
+        ],
+        "source_master_preserved_byte_for_byte": true,
+        "source_regenerated": false,
+        "source_repainted": false,
+        "alpha_threshold": 128,
+        "alpha_major_components": {
+          "128": [
+            524642
+          ],
+          "255": [
+            425996,
+            74827
+          ]
+        },
+        "alpha_note": "Partial-alpha bar/dot bridge retained according to the supplied source; no artificial gap or geometry changes.",
+        "fit": {
+          "master_visible_bounds": [
+            42,
+            49,
+            955,
+            1491
+          ],
+          "scale": 0.710124826629681,
+          "placed_box": [
+            28,
+            0,
+            676,
+            1024
+          ]
+        },
+        "canvas_transform": "One uniform transform for the entire mark; no separate stem/dot fitting",
+        "replacement_scale": 32,
+        "game_tint": [
+          240,
+          64,
+          32
+        ],
+        "native_palette_reconstructed": true,
+        "neighboring_registration_texels_preserved": true,
+        "user_approved": true,
+        "selected_date": "2026-12-02"
+      }
     },
     {
       "name": "attention-exclamation",
@@ -260,8 +315,7 @@
     "path": "assets/sources/ui-art-v0.12/attention-exclamation-v0.11.png",
     "sha256": "5149e0d3490e985b87669b4cd701a824c50a3a5b5fddecf8a9db45020858603c"
   },
-  "large_exclamation_final_prompt": "Use case: precise-object-edit.\nEdit the attached exclamation sprite. Change ONLY the orange/amber INNER bevel band between the cream face and the dark brown outer outline.\n\nMake the deeper orange part of this inner band about 75 percent wider (roughly 1.75 times its current width), continuously around BOTH the long bar and the separate dot. Expand this orange band inward into the cream face. Give the deeper warm orange/ochre portion enough visible area to read as a substantial colored band, rather than a thin pale-gold line. Retain a restrained narrow lighter highlight on the upper-left side and the existing deeper orange lower-right shading.\n\nKeep the thick DARK BROWN OUTER outline at its present weight, darkness and outer boundary. Preserve the approved angular cap, shoulder notches, uneven lower tip, irregular detached dot, the narrow gap between bar and dot, and their exact arrangement and scale. Keep the cream face and its subtle shading. Preserve the current untinted cream/amber/brown palette; the game itself supplies the orange tint.\n\nKeep the original 1040 by 1512 canvas, full framing, and genuinely transparent background. Only the interior colored bevel becomes wider; preserve the approved exterior silhouette.",
-  "large_exclamation_generation_mode": "Built-in image_gen edit",
+  "large_exclamation_generation_mode": "Maintainer-selected Photoshop final PNG; no regeneration during integration",
   "large_exclamation_source_palette_preserved": true,
   "large_exclamation_game_tint": [
     240,
@@ -270,5 +324,12 @@
   ],
   "attention_method": "Remove white rim in the registered sprite without moving retained black pixels; no new shape generation.",
   "balloon_paper_artwork_changed": false,
-  "android_device_tested": false
+  "android_device_tested": false,
+  "large_exclamation_selection": {
+    "source_filename": "exclafinal.png",
+    "source_sha256": "e50f327d012acf63ec1bdef08e0d1dd2891bd9569f6b83836df02b33c35a6c40",
+    "selection_date": "2026-12-02",
+    "method": "User Photoshop edits; full source preserved byte-for-byte, palette/registration derived separately",
+    "source_regenerated": false
+  }
 }

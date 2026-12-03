@@ -28,18 +28,18 @@
       "edition": "ui-art",
       "platform": "android",
       "pngs": 181,
-      "bytes": 17483784,
-      "sha256": "90325b1573357667929f657c77c8d011465b75e7bdefe14781e066ec3c17f983",
-      "pack_fingerprint": "c65fe430d191fac5130619ea80ccf6daf922a92f1f9657d3d3ce12ee146ecb94"
+      "bytes": 17491716,
+      "sha256": "ee566cad12e51ee15459fd68ca94f22533e4e5ed3cbf244709b57ad107b48671",
+      "pack_fingerprint": "4212f1095fcaa5872ae1f361f20be2ced525fdd7e0d2764d229c8dd41fae71a6"
     },
     {
       "name": "vagrant-story-ui-art-v0.12-desktop.zip",
       "edition": "ui-art",
       "platform": "desktop",
       "pngs": 181,
-      "bytes": 17481273,
-      "sha256": "b8d5a09b251532d3c8b51034e16996fe7936fd98ed546aa246de8fea294ebda7",
-      "pack_fingerprint": "c65fe430d191fac5130619ea80ccf6daf922a92f1f9657d3d3ce12ee146ecb94"
+      "bytes": 17489205,
+      "sha256": "b03b42933a55d8c84190fe5eaaba617b721a3ea54bd1e3216cbd5e2aebc44b06",
+      "pack_fingerprint": "4212f1095fcaa5872ae1f361f20be2ced525fdd7e0d2764d229c8dd41fae71a6"
     }
   ]
 }

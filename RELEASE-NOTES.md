@@ -4,7 +4,7 @@
 
 - The final, maintainer-supplied D-pad artwork, including its black backing and blue highlights.
 - Smooth black dots for the one-, two- and three-dot battle balloons.
-- A large orange attack-timing exclamation with the traced angular shape, dark outer outline and wider orange inner band.
+- A large orange attack-timing exclamation using the final Photoshop artwork, with flowing orange bevels and a dark raised side.
 
 ### Fixed
 

@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "pack_fingerprint": "c65fe430d191fac5130619ea80ccf6daf922a92f1f9657d3d3ce12ee146ecb94",
+  "pack_fingerprint": "4212f1095fcaa5872ae1f361f20be2ced525fdd7e0d2764d229c8dd41fae71a6",
   "baseline_pack_fingerprint": "17fd7c3fcea0316194eb4b1f0be65714716bc98e11b0e28ab7fa03364fd6bd2d",
   "source_state_sha256": "0b0e8bee2f0673f69b81c549b2d6a901a708e7d93b3fcaef7ee9598c783b4d65",
   "frame": 3000,
@@ -120,8 +120,8 @@
         377
       ],
       "replacement_scale": 32,
-      "changed_pixels": 13775,
-      "interior_samples": 8484,
+      "changed_pixels": 15487,
+      "interior_samples": 4728,
       "invalid_samples": 0,
       "source_texel_guard": 12,
       "method": "Preserved native palette with actual RGB240,64,32 game tint"
@@ -258,8 +258,8 @@
         1229
       ],
       "replacement_scale": 32,
-      "changed_pixels": 51901,
-      "interior_samples": 33911,
+      "changed_pixels": 58689,
+      "interior_samples": 18948,
       "invalid_samples": 0,
       "source_texel_guard": 12,
       "method": "Preserved native palette with actual RGB240,64,32 game tint"
@@ -294,7 +294,7 @@
   },
   "frame_hashes": {
     "original": "d49e6cfbf126f76362e297fc411b2c1490c2b941617cd9cfcda2f91da3b32620",
-    "hd": "be376d48f6bdef547bbda6eea411702f33a5e7cf5ad18f52d3fb691f6e339664"
+    "hd": "c5e352b12027e822bf36235b281f6ef8744a03002784014a251b847a9a102921"
   },
   "captured_files": [
     {
@@ -883,7 +883,7 @@
     },
     {
       "filename": "texpage-STP4-D0DAE12DA757FB53-10372DDFDDA62BD6-64x256-192-0-24x32-P0-15.png",
-      "sha256": "e6adf22c0c2a7ae07512bc4b7351c5d5f7079ce60980ffca0a0b0f3c11d41f7a"
+      "sha256": "3319a3112ac3a5166e0f9f7925e1530391e489db648b7d31f43407dd4f1a1a5c"
     },
     {
       "filename": "texpage-STP4-D4E4C8F91ECB03DA-04763BAD5CD988E4-64x256-96-112-16x16-P0-15.png",

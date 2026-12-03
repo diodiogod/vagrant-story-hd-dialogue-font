@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "purpose": "Private controlled renderer comparison on light gray; no sprite regeneration or release modification",
+  "renderer": "Vulkan",
+  "resolution_scale": 5,
+  "filters": "Nearest / Nearest",
+  "frame": 3000,
+  "background": "Actual opaque GPU tile RGB208,208,208 behind the original textured draws",
+  "game_tint": [
+    240,
+    64,
+    32
+  ],
+  "source_state_sha256": "6441a21d8e36ac6f4543e559176301283249579f6fe69e0a99c093475cee1e3a",
+  "records": [
+    {
+      "variant": "original",
+      "frame_sha256": "ac6dd3cdb208ae687f38583834f2549fc37c2912ee878b69ebf5da508030447d",
+      "pack_fingerprint": "17fd7c3fcea0316194eb4b1f0be65714716bc98e11b0e28ab7fa03364fd6bd2d",
+      "background_checks": [
+        {
+          "zoom": 1,
+          "background_median_rgb": [
+            208.0,
+            208.0,
+            208.0
+          ]
+        },
+        {
+          "zoom": 2,
+          "background_median_rgb": [
+            208.0,
+            208.0,
+            208.0
+          ]
+        }
+      ],
+      "changed_pixels_outside_symbols": 0
+    },
+    {
+      "variant": "new-photoshop",
+      "frame_sha256": "09a015373fc438bea3688bdb7aea31db2989eb8f470e7fa6e4cdfbbc0411c8d4",
+      "pack_fingerprint": "dd5bd2a2431e96d8837bdcbae0d3a805ba8b7ec0667f67d417645cd604c9a244",
+      "background_checks": [
+        {
+          "zoom": 1,
+          "background_median_rgb": [
+            208.0,
+            208.0,
+            208.0
+          ]
+        },
+        {
+          "zoom": 2,
+          "background_median_rgb": [
+            208.0,
+            208.0,
+            208.0
+          ]
+        }
+      ],
+      "changed_pixels_outside_symbols": 0
+    }
+  ],
+  "frame_boxes": {
+    "1": [
+      1854,
+      100,
+      2034,
+      377
+    ],
+    "2": [
+      1790,
+      679,
+      2145,
+      1229
+    ]
+  },
+  "comparison": "docs/images/large-exclamation-light-v0.12.png",
+  "native_size_comparison": null,
+  "release_unchanged": true,
+  "android_device_tested": false,
+  "black_border_renderer_verified": true,
+  "black_border_presented_rgb_checks": [
+    {
+      "zoom": 1,
+      "sampled_presented_pixels": 1401,
+      "near_black_pixels": 1213,
+      "median_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "zoom": 2,
+      "sampled_presented_pixels": 3810,
+      "near_black_pixels": 3787,
+      "median_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "black_border_encoding": "RGB0 alpha128 -> PS1 0x8000; opaque draw retains black",
+  "source_master_preserved_byte_for_byte": true,
+  "source_regenerated": false,
+  "source_sha256": "2214e4fed3e641e110c75ae6bfb6f77f6d2bd99d897a9484c28aa547e0183543",
+  "pack_fingerprint": "dd5bd2a2431e96d8837bdcbae0d3a805ba8b7ec0667f67d417645cd604c9a244"
+}

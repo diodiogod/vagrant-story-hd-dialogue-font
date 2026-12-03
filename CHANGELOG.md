@@ -1,16 +1,16 @@
 # Visual changelog
 
-## v0.12 beta — 2026-11-22 · D-pad and combat expressions
+## v0.12 beta — 2026-12-03 · D-pad and combat expressions
 
 ### Added
 
-- The final, maintainer-supplied D-pad artwork, including its black backing and blue highlights.
-- Smooth black dots for the one-, two- and three-dot battle balloons.
-- A large orange attack-timing exclamation using the final Photoshop artwork, with flowing orange bevels and a dark raised side.
+- Final D-pad artwork with black backing and blue highlights.
+- Smooth black dots for one-, two- and three-dot battle balloons.
+- The large orange attack-timing exclamation using the supplied Photoshop artwork, with warm bevels and a clear black outer border.
 
 ### Fixed
 
-- Removed the white border from the small black attention exclamation inside battle balloons.
+- Removed the white surround from the small attention exclamation in battle balloons.
 
 These changes belong to **HD Fonts + UI Art**, which remains a work in progress.
 **HD Fonts** stays unchanged at 116 textures. The art edition has 181 textures:
@@ -27,11 +27,13 @@ Art direction and interpretation by diodiogod.
 ![Original and final dots, black attention mark and orange timing mark](docs/images/combat-punctuation-v0.12.png)
 
 [Large exclamation detail](docs/images/large-exclamation-v0.12.png) ·
+[Light-background contrast](docs/images/large-exclamation-light-v0.12.png) ·
 [Testing](docs/TESTING.md#v012-beta)
 
 The complete art pack passed controlled Windows Vulkan checks at native and
-2x size, with no changes outside the 12 artwork draw regions. Android device
-testing of the final package remains pending.
+2x size, with no changes outside the 12 artwork draw regions. The final orange
+mark's black border was also checked over a light background. Android device
+testing of the complete release remains unconfirmed.
 
 ## v0.11 beta — 2026-11-17 · Boss-results fonts
 

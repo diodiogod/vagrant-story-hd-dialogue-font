@@ -11,8 +11,11 @@ frame-3000 captures. The source save, disc and VRAM data were not modified.
 
 Matched frames have **zero changed pixels outside the 12 artwork regions**.
 The black dot/attention/D-pad interiors remain opaque. The large exclamation
-uses the selected Photoshop final, its original palette and RGB240,64,32 game
-tint; its 32x export retains the supplied painted contours and depth. Other
+uses the approved `exclafinal2.png` Photoshop revision, the native face palette
+and RGB240,64,32 game tint. Its retained black surround uses RGB0 with alpha128
+so it remains visible in the opaque STP4 draw. The 32x export retains the supplied
+painted contours and depth. A separate light-gray GPU specimen confirms the
+border is opaque at native and 2x size. Other
 textures stay at 8x. All 116 shared fonts
 and 177 of the 178 released textures remain byte-identical; only the small
 attention mark is replaced, and three artwork files are added.
@@ -20,7 +23,8 @@ attention mark is replaced, and three artwork files are added.
 [D-pad](images/dpad-v0.12.png) · [Combat expressions](images/combat-punctuation-v0.12.png) ·
 [Full measurements](evidence/ui-art-rendered-v0.12.json) ·
 [Registration](evidence/ui-art-registration-v0.12.json) ·
-[Final source records](editing-records-v0.12.json).
+[Final source records](editing-records-v0.12.json) ·
+[Light-background border checks](evidence/timing-border-light-v0.12.json).
 
 This is controlled rendering coverage. Natural shortcut/event behavior and
 Android device testing of the final complete archives remain pending. Earlier

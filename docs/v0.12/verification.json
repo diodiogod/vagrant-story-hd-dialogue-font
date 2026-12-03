@@ -2,11 +2,11 @@
   "name": "Vagrant Story HD Fonts & UI",
   "version": "0.12-beta",
   "package_version": "0.12",
-  "date": "2026-11-22",
+  "date": "2026-12-03",
   "game": "Vagrant Story USA SLUS-01040",
   "scale": 8,
   "pngs": 181,
-  "pack_fingerprint": "4212f1095fcaa5872ae1f361f20be2ced525fdd7e0d2764d229c8dd41fae71a6",
+  "pack_fingerprint": "dd5bd2a2431e96d8837bdcbae0d3a805ba8b7ec0667f67d417645cd604c9a244",
   "files": [
     {
       "filename": "texpage-STP4-065D13C54C34C0FB-69491D7E26769824-64x256-228-0-28x16-P0-15.png",
@@ -594,7 +594,7 @@
     },
     {
       "filename": "texpage-STP4-D0DAE12DA757FB53-10372DDFDDA62BD6-64x256-192-0-24x32-P0-15.png",
-      "sha256": "3319a3112ac3a5166e0f9f7925e1530391e489db648b7d31f43407dd4f1a1a5c"
+      "sha256": "525a45a514664af2d116b9facda1a0360092be43974de0bfdb0b962edb6debb7"
     },
     {
       "filename": "texpage-STP4-D4E4C8F91ECB03DA-04763BAD5CD988E4-64x256-96-112-16x16-P0-15.png",
@@ -1156,7 +1156,13 @@
       }
     },
     "v012_release_preparation_requested": true,
-    "final_exclamation_source_approved": true
+    "final_exclamation_source_approved": true,
+    "v012_release_approved": {
+      "date": "2026-12-03",
+      "evidence": "Maintainer: looks good lets publish this one",
+      "pack_fingerprint": "dd5bd2a2431e96d8837bdcbae0d3a805ba8b7ec0667f67d417645cd604c9a244",
+      "android_platform_specified": false
+    }
   },
   "menu_glow": {
     "included_in_pack": true,
@@ -1184,7 +1190,7 @@
     "information_framebuffer_ghost": "Native framebuffer-copy lettering can remain beneath the HD heading. Transparency retained; no black-fill workaround included."
   },
   "release_packages": "docs/v0.12/packages.json",
-  "status": "v0.12 beta prepared locally; final Photoshop exclamation selected; unpublished",
+  "status": "v0.12 beta approved for publication; final Photoshop revision and complete-pack checks passed",
   "previous_development": "docs/v0.5/verification.json",
   "unchanged_v05_pngs": 101,
   "edition_manifest": "editions.json",
@@ -1197,7 +1203,7 @@
     "ui-art": {
       "name": "HD Fonts + UI Art",
       "pngs": 181,
-      "pack_fingerprint": "4212f1095fcaa5872ae1f361f20be2ced525fdd7e0d2764d229c8dd41fae71a6"
+      "pack_fingerprint": "dd5bd2a2431e96d8837bdcbae0d3a805ba8b7ec0667f67d417645cd604c9a244"
     }
   },
   "shared_fonts_reference": {
@@ -1240,7 +1246,9 @@
     "render_evidence": "docs/evidence/ui-art-rendered-v0.12.json",
     "work_in_progress": true,
     "android_device_tested": false,
-    "final_exclamation_source": "exclafinal.png",
-    "final_exclamation_master_sha256": "e50f327d012acf63ec1bdef08e0d1dd2891bd9569f6b83836df02b33c35a6c40"
+    "final_exclamation_source": "exclafinal2.png",
+    "final_exclamation_master_sha256": "2214e4fed3e641e110c75ae6bfb6f77f6d2bd99d897a9484c28aa547e0183543",
+    "dark_border_renderer_verified": true,
+    "light_background_evidence": "docs/evidence/timing-border-light-v0.12.json"
   }
 }

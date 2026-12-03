@@ -7,7 +7,7 @@
   "matching_texture_entries": 181,
   "extra_wrapper_directory_rejected": true,
   "config_yaml_excluded": true,
-  "pack_fingerprint": "4212f1095fcaa5872ae1f361f20be2ced525fdd7e0d2764d229c8dd41fae71a6",
+  "pack_fingerprint": "dd5bd2a2431e96d8837bdcbae0d3a805ba8b7ec0667f67d417645cd604c9a244",
   "format_verified_against_apk": true,
   "device_evidence": "The new D-pad and combat punctuation, and the complete v0.12 archives, await Android device testing. Earlier reports retain their recorded hashes.",
   "required_filter_settings": {
@@ -15,8 +15,8 @@
     "sprite_texture_filtering": "Nearest Neighbor"
   },
   "pgxp_workaround": "Disable PGXP Geometry Correction in per-game settings; keep both filters Nearest",
-  "archive_hashes": "Local release-assets/SHA256SUMS.txt; intended GitHub tag v0.12-beta (not published)",
-  "status": "v0.12 beta prepared locally; final Photoshop exclamation selected; unpublished",
+  "archive_hashes": "GitHub release v0.12-beta: SHA256SUMS.txt",
+  "status": "Approved v0.12 release payload; importer paths verified; device testing unconfirmed",
   "current_payload_device_tested": false,
   "preceding_v05_device_report": {
     "evidence": "Maintainer reported the supplied Android package looks great; only affinity + appeared blurry.",
@@ -35,7 +35,7 @@
     "ui-art": {
       "name": "HD Fonts + UI Art",
       "pngs": 181,
-      "pack_fingerprint": "4212f1095fcaa5872ae1f361f20be2ced525fdd7e0d2764d229c8dd41fae71a6"
+      "pack_fingerprint": "dd5bd2a2431e96d8837bdcbae0d3a805ba8b7ec0667f67d417645cd604c9a244"
     }
   },
   "device_tested_test_archive_sha256": "a6ef11d660a46abfa15b1e27d05eab6d833df2e799d51996cd99f18de6cff635",

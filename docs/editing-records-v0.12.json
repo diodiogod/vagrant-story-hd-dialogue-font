@@ -118,7 +118,7 @@
       "palette_from_source_state": "playtest-states/savestate_3.sav",
       "evidence": "BATTLE.PRG/2842C.c func_800970BC: UV192,0 to214,32, CLUT960,221, RGB240,64,32",
       "master": "assets/sources/ui-art-v0.12/large-timing-exclamation.png",
-      "master_sha256": "e50f327d012acf63ec1bdef08e0d1dd2891bd9569f6b83836df02b33c35a6c40",
+      "master_sha256": "2214e4fed3e641e110c75ae6bfb6f77f6d2bd99d897a9484c28aa547e0183543",
       "registration_rect": [
         192,
         0,
@@ -126,37 +126,36 @@
         32
       ],
       "filename": "texpage-STP4-D0DAE12DA757FB53-10372DDFDDA62BD6-64x256-192-0-24x32-P0-15.png",
-      "sha256": "3319a3112ac3a5166e0f9f7925e1530391e489db648b7d31f43407dd4f1a1a5c",
+      "sha256": "525a45a514664af2d116b9facda1a0360092be43974de0bfdb0b962edb6debb7",
       "fit": {
         "master_visible_bounds": [
-          42,
-          49,
-          955,
-          1491
+          19,
+          26,
+          978,
+          1514
         ],
-        "scale": 0.710124826629681,
+        "scale": 0.6881720430107527,
         "placed_box": [
-          28,
+          22,
           0,
-          676,
+          682,
           1024
         ]
       },
       "alpha_threshold": 128,
       "neighboring_registration_texels_preserved": true,
       "replacement_scale": 32,
-      "final_selection": "Maintainer-selected exclafinal.png, 2026-12-02",
+      "final_selection": "Maintainer approved exclafinal2.png for publication on 2026-12-03",
       "source_master_preserved_byte_for_byte": true,
       "source_regenerated": false,
       "user_approved": true,
-      "method": "Final maintainer Photoshop export, uniformly fitted as a whole, native palette and STP reconstructed",
-      "source_filename": "exclafinal.png",
-      "selected_date": "2026-12-02",
+      "method": "Supplied exclafinal2.png copied exactly; uniform native registration and STP reconstruction only",
+      "source_filename": "exclafinal2.png",
+      "selected_date": "2026-12-03",
       "alpha_registration": {
-        "status": "Maintainer selected final Photoshop export; renderer pending",
-        "source_sha256": "e50f327d012acf63ec1bdef08e0d1dd2891bd9569f6b83836df02b33c35a6c40",
-        "master": "exclafinal.png",
-        "master_sha256": "e50f327d012acf63ec1bdef08e0d1dd2891bd9569f6b83836df02b33c35a6c40",
+        "source_sha256": "2214e4fed3e641e110c75ae6bfb6f77f6d2bd99d897a9484c28aa547e0183543",
+        "master": "exclafinal2.png",
+        "master_sha256": "2214e4fed3e641e110c75ae6bfb6f77f6d2bd99d897a9484c28aa547e0183543",
         "dimensions": [
           1032,
           1524
@@ -164,43 +163,125 @@
         "source_master_preserved_byte_for_byte": true,
         "source_regenerated": false,
         "source_repainted": false,
-        "alpha_threshold": 128,
-        "alpha_major_components": {
-          "128": [
-            524642
-          ],
-          "255": [
-            425996,
-            74827
-          ]
-        },
-        "alpha_note": "Partial-alpha bar/dot bridge retained according to the supplied source; no artificial gap or geometry changes.",
+        "source_alpha_changed": false,
+        "source_border_or_shape_modified": false,
         "fit": {
           "master_visible_bounds": [
-            42,
-            49,
-            955,
-            1491
+            19,
+            26,
+            978,
+            1514
           ],
-          "scale": 0.710124826629681,
+          "scale": 0.6881720430107527,
           "placed_box": [
-            28,
+            22,
             0,
-            676,
+            682,
             1024
           ]
         },
-        "canvas_transform": "One uniform transform for the entire mark; no separate stem/dot fitting",
+        "registration_identical_to_v105": true,
         "replacement_scale": 32,
-        "game_tint": [
-          240,
-          64,
-          32
+        "export_note": "One uniform whole-mark fit, standard alpha128 threshold and untinted native palette with retained dark-border colors; source file unmodified.",
+        "palette_rgb": [
+          [
+            33,
+            0,
+            0
+          ],
+          [
+            57,
+            16,
+            0
+          ],
+          [
+            90,
+            33,
+            0
+          ],
+          [
+            107,
+            49,
+            8
+          ],
+          [
+            132,
+            66,
+            16
+          ],
+          [
+            148,
+            90,
+            33
+          ],
+          [
+            173,
+            107,
+            41
+          ],
+          [
+            189,
+            123,
+            49
+          ],
+          [
+            214,
+            148,
+            66
+          ],
+          [
+            214,
+            156,
+            82
+          ],
+          [
+            222,
+            173,
+            99
+          ],
+          [
+            231,
+            189,
+            123
+          ],
+          [
+            239,
+            206,
+            140
+          ],
+          [
+            247,
+            222,
+            156
+          ],
+          [
+            255,
+            239,
+            181
+          ],
+          [
+            16,
+            8,
+            0
+          ],
+          [
+            24,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
         ],
-        "native_palette_reconstructed": true,
+        "black_registered_pixels": 42293,
+        "black_encoding_word": "0x8000",
+        "invisible_zero_word_negative_control_rejected": true,
         "neighboring_registration_texels_preserved": true,
-        "user_approved": true,
-        "selected_date": "2026-12-02"
+        "public_release_unchanged": true,
+        "android_device_tested": false,
+        "date": "2026-12-03"
       }
     },
     {
@@ -316,7 +397,7 @@
     "sha256": "5149e0d3490e985b87669b4cd701a824c50a3a5b5fddecf8a9db45020858603c"
   },
   "large_exclamation_generation_mode": "Maintainer-selected Photoshop final PNG; no regeneration during integration",
-  "large_exclamation_source_palette_preserved": true,
+  "large_exclamation_source_palette_preserved": false,
   "large_exclamation_game_tint": [
     240,
     64,
@@ -326,10 +407,29 @@
   "balloon_paper_artwork_changed": false,
   "android_device_tested": false,
   "large_exclamation_selection": {
-    "source_filename": "exclafinal.png",
-    "source_sha256": "e50f327d012acf63ec1bdef08e0d1dd2891bd9569f6b83836df02b33c35a6c40",
-    "selection_date": "2026-12-02",
-    "method": "User Photoshop edits; full source preserved byte-for-byte, palette/registration derived separately",
+    "source_filename": "exclafinal2.png",
+    "source_sha256": "2214e4fed3e641e110c75ae6bfb6f77f6d2bd99d897a9484c28aa547e0183543",
+    "selection_date": "2026-12-03",
+    "method": "User Photoshop revision; exact source retained, uniform registration only",
     "source_regenerated": false
-  }
+  },
+  "large_exclamation_native_face_palette_retained": true,
+  "large_exclamation_border_palette_extension_rgb": [
+    [
+      16,
+      8,
+      0
+    ],
+    [
+      24,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "large_exclamation_black_encoding": "RGB0 and alpha128 survive opaque STP4 draw as nonzero word 0x8000"
 }
